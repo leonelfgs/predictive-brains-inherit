@@ -169,8 +169,8 @@ Please cite the paper. If you use the code specifically, cite the archived relea
   title   = {Two-timescale model for {\emph{What Predictive Brains Inherit}}},
   year    = {2026},
   version = {v3},
-  doi     = {TO BE INSERTED},
-  url     = {TO BE INSERTED}
+  doi     = {10.5281/zenodo.22018805},
+  url     = {https://doi.org/10.5281/zenodo.22018805}
 }
 ```
 
